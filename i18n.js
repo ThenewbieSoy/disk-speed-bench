@@ -13,8 +13,8 @@
       dir: 'ltr',
       nativeName: 'English',
       shortCode: 'EN',
-      pageTitle: 'Local Storage Speed Tester · Browser I/O',
-      metaDescription: '100% client-side local sequential read/write storage speed tester using the File System Access API. No backend, no data uploads.',
+      pageTitle: 'Local Storage Speed Test — Free Browser SSD, HDD & USB Benchmark',
+      metaDescription: 'Free 100% client-side SSD, HDD, USB & SD speed test in your browser. Measure real read/write MB/s, project GB/h, compare tiers, and track history locally.',
       headerTitle: 'Local Storage Speed Tester',
       headerSubtitle: 'Local sequential read & write via <code>File System Access API</code>',
       privacyBadge: '100% Local · Offline',
@@ -189,7 +189,18 @@
       unitSecShort: 's',
       unitMinShort: 'min',
       unitHourShort: 'h',
-      lessThanOneSec: '< 1 s'
+      lessThanOneSec: '< 1 s',
+
+      faqTitle: '6. Frequently Asked Questions',
+      faqBadge: 'How it works',
+      faqQ1: 'Is it safe? Are my files uploaded anywhere?',
+      faqA1: 'Yes, it is 100% client-side and offline. Your browser only writes and reads a temporary file (bench_tmp.bin) inside the folder you explicitly choose, deletes it automatically afterward, and never sends data over the internet.',
+      faqQ2: 'How is this different from CrystalDiskMark?',
+      faqA2: 'CrystalDiskMark uses low-level native OS APIs and direct I/O to bypass system caches. This tool measures browser-level sequential I/O via the File System Access API, so OS caches, write buffers, and SLC caches can influence peak speeds, while sustained runs closely reflect real-world file copies.',
+      faqQ3: 'Which browsers are supported?',
+      faqA3: 'Running local read/write benchmarks requires desktop Chromium browsers that support window.showDirectoryPicker(), such as Google Chrome, Microsoft Edge, or Brave. On Firefox, Safari, or mobile devices, the copy time calculator and interface reference table remain available.',
+      faqQ4: 'How are GB/minute and GB/hour calculated?',
+      faqA4: 'Projections are computed from your sustained write speed (or average speed on short tests) using binary gigabytes (1 GB = 1024 MB): GB/min = (MB/s × 60) / 1024 and GB/hour = (MB/s × 3600) / 1024.'
     },
 
     es: {
@@ -373,7 +384,18 @@
       unitSecShort: 's',
       unitMinShort: 'min',
       unitHourShort: 'h',
-      lessThanOneSec: '< 1 s'
+      lessThanOneSec: '< 1 s',
+
+      faqTitle: '6. Preguntas frecuentes',
+      faqBadge: 'Cómo funciona',
+      faqQ1: '¿Es seguro? ¿Se suben mis archivos a internet?',
+      faqA1: 'Sí, es 100% local y sin conexión. El navegador solo escribe y lee un archivo temporal (bench_tmp.bin) dentro de la carpeta que eliges explícitamente, lo borra al terminar y nunca envía datos a internet.',
+      faqQ2: '¿En qué se diferencia de CrystalDiskMark?',
+      faqA2: 'CrystalDiskMark usa APIs nativas de bajo nivel e I/O directo para evitar la caché del sistema. Esta herramienta mide E/S secuencial desde el navegador mediante File System Access API, por lo que la caché del SO y los búferes influyen en los picos, mientras que las pruebas sostenidas reflejan bien las copias reales.',
+      faqQ3: '¿Qué navegadores son compatibles?',
+      faqA3: 'Las pruebas de lectura y escritura local requieren navegadores Chromium de escritorio compatibles con window.showDirectoryPicker(), como Google Chrome, Microsoft Edge o Brave. En Firefox, Safari o móviles siguen disponibles la calculadora y la tabla de referencia.',
+      faqQ4: '¿Cómo se calculan GB/minuto y GB/hora?',
+      faqA4: 'Las proyecciones se calculan a partir de tu velocidad sostenida de escritura (o el promedio en pruebas cortas) usando gigabytes binarios (1 GB = 1024 MB): GB/min = (MB/s × 60) / 1024 y GB/hora = (MB/s × 3600) / 1024.'
     },
 
     zh: {
@@ -557,7 +579,18 @@
       unitSecShort: '秒',
       unitMinShort: '分',
       unitHourShort: '小时',
-      lessThanOneSec: '< 1 秒'
+      lessThanOneSec: '< 1 秒',
+
+      faqTitle: '6. 常见问题',
+      faqBadge: '工作原理',
+      faqQ1: '安全吗？我的文件会上传到网络吗？',
+      faqA1: '完全安全，100% 本地离线运行。浏览器只会在您主动选择的文件夹内写入和读取一个临时文件（bench_tmp.bin），测试完成后自动删除，绝不向互联网发送任何数据。',
+      faqQ2: '它与 CrystalDiskMark 有什么区别？',
+      faqA2: 'CrystalDiskMark 使用底层系统 API 和直接 I/O 来绕过系统缓存。本工具通过 File System Access API 测试浏览器层面的顺序读写，因此会受系统缓存和 SLC 缓存影响，但持续测试结果能很好地反映实际文件拷贝速度。',
+      faqQ3: '支持哪些浏览器？',
+      faqA3: '本地读写测速需要支持 window.showDirectoryPicker() 的桌面端 Chromium 浏览器，如 Google Chrome、Microsoft Edge 或 Brave。在 Firefox、Safari 或移动设备上，仍可使用拷贝时间计算器和速度参考表。',
+      faqQ4: 'GB/分钟 和 GB/小时 是如何计算的？',
+      faqA4: '预估值基于持续写入速度（短时测试则取平均速度）按二进制换算（1 GB = 1024 MB）：GB/分钟 = (MB/s × 60) / 1024，GB/小时 = (MB/s × 3600) / 1024。'
     },
 
     hi: {
@@ -741,7 +774,18 @@
       unitSecShort: 'से',
       unitMinShort: 'मि',
       unitHourShort: 'घं',
-      lessThanOneSec: '< 1 से'
+      lessThanOneSec: '< 1 से',
+
+      faqTitle: '6. अक्सर पूछे जाने वाले प्रश्न',
+      faqBadge: 'यह कैसे काम करता है',
+      faqQ1: 'क्या यह सुरक्षित है? क्या मेरी फ़ाइलें अपलोड होती हैं?',
+      faqA1: 'हाँ, यह 100% क्लाइंट-साइड और ऑफ़लाइन है। ब्राउज़र केवल आपके द्वारा चुने गए फ़ोल्डर में एक अस्थायी फ़ाइल (bench_tmp.bin) लिखता और पढ़ता है, बाद में उसे स्वतः हटा देता है और इंटरनेट पर कोई डेटा नहीं भेजता।',
+      faqQ2: 'यह CrystalDiskMark से कैसे अलग है?',
+      faqA2: 'CrystalDiskMark सिस्टम कैश को बायपास करने के लिए लो-लेवल नेटिव OS API का उपयोग करता है। यह टूल File System Access API के ज़रिए ब्राउज़र-स्तरीय सीक्वेंशियल I/O मापता है, इसलिए OS और SLC कैश पीक को प्रभावित कर सकते हैं, जबकि निरंतर टेस्ट वास्तविक कॉपी गति को दर्शाते हैं।',
+      faqQ3: 'कौन से ब्राउज़र समर्थित हैं?',
+      faqA3: 'लोकल रीड/राइट टेस्ट के लिए window.showDirectoryPicker() समर्थित डेस्कटॉप Chromium ब्राउज़र जैसे Google Chrome, Microsoft Edge या Brave आवश्यक हैं। Firefox, Safari या मोबाइल पर कॉपी कैलकुलेटर और संदर्भ तालिका उपलब्ध रहती है।',
+      faqQ4: 'GB/मिनट और GB/घंटा की गणना कैसे होती है?',
+      faqA4: 'अनुमान आपकी निरंतर राइट गति (या छोटे टेस्ट में औसत गति) से बाइनरी गीगाबाइट (1 GB = 1024 MB) का उपयोग करके निकाले जाते हैं: GB/मिनट = (MB/s × 60) / 1024 और GB/घंटा = (MB/s × 3600) / 1024।'
     },
 
     ar: {
@@ -925,7 +969,18 @@
       unitSecShort: 'ث',
       unitMinShort: 'د',
       unitHourShort: 'س',
-      lessThanOneSec: '< 1 ث'
+      lessThanOneSec: '< 1 ث',
+
+      faqTitle: '6. الأسئلة الشائعة',
+      faqBadge: 'كيف يعمل',
+      faqQ1: 'هل هو آمن؟ وهل يتم رفع ملفاتي إلى الإنترنت؟',
+      faqA1: 'نعم، يعمل محلياً 100% دون اتصال. يكتب المتصفح ويقرأ ملفاً مؤقتاً واحداً فقط (bench_tmp.bin) داخل المجلد الذي تختاره بنفسك، ثم يحذفه تلقائياً ولا يرسل أي بيانات عبر الإنترنت.',
+      faqQ2: 'كيف يختلف عن CrystalDiskMark؟',
+      faqA2: 'يستخدم CrystalDiskMark واجهات نظام منخفضة المستوى وإدخالاً/إخراجاً مباشراً لتجاوز ذاكرة التخزين المؤقت. تقيس هذه الأداة الأداء المتسلسل من المتصفح عبر File System Access API، لذا قد تؤثر ذاكرة النظام وSLC على الذروة، بينما تعكس الاختبارات المستمرة سرعة النسخ الفعلية.',
+      faqQ3: 'ما هي المتصفحات المدعومة؟',
+      faqA3: 'يتطلب اختبار القراءة والكتابة المحلي متصفحات Chromium على سطح المكتب التي تدعم window.showDirectoryPicker() مثل Google Chrome وMicrosoft Edge وBrave. على Firefox وSafari والهواتف تظل الحاسبة وجدول المراجع متاحة.',
+      faqQ4: 'كيف يتم حساب GB/دقيقة وGB/ساعة؟',
+      faqA4: 'تُحسب التقديرات من سرعة الكتابة المستمرة (أو المتوسط في الاختبارات القصيرة) باستخدام الغيغابايت الثنائي (1 GB = 1024 MB): GB/دقيقة = (MB/s × 60) / 1024 وGB/ساعة = (MB/s × 3600) / 1024.'
     },
 
     fr: {
@@ -1109,7 +1164,18 @@
       unitSecShort: 's',
       unitMinShort: 'min',
       unitHourShort: 'h',
-      lessThanOneSec: '< 1 s'
+      lessThanOneSec: '< 1 s',
+
+      faqTitle: '6. Questions fréquentes',
+      faqBadge: 'Fonctionnement',
+      faqQ1: 'Est-ce sécurisé ? Mes fichiers sont-ils envoyés en ligne ?',
+      faqA1: 'Oui, tout fonctionne 100 % en local et hors ligne. Le navigateur écrit et lit uniquement un fichier temporaire (bench_tmp.bin) dans le dossier que vous choisissez, le supprime ensuite automatiquement et n’envoie aucune donnée sur internet.',
+      faqQ2: 'Quelle est la différence avec CrystalDiskMark ?',
+      faqA2: 'CrystalDiskMark utilise des API système bas niveau en E/S directes pour contourner le cache OS. Cet outil mesure les E/S séquentielles du navigateur via la File System Access API : le cache OS et SLC peut influencer les pics, tandis que les tests soutenus reflètent bien les copies réelles.',
+      faqQ3: 'Quels navigateurs sont pris en charge ?',
+      faqA3: 'Les tests locaux nécessitent un navigateur Chromium de bureau compatible avec window.showDirectoryPicker(), tel que Google Chrome, Microsoft Edge ou Brave. Sur Firefox, Safari ou mobile, la calculatrice et le tableau de référence restent utilisables.',
+      faqQ4: 'Comment sont calculés les GB/minute et GB/heure ?',
+      faqA4: 'Les projections sont calculées à partir de votre vitesse d’écriture soutenue (ou moyenne sur un test court) en gigaoctets binaires (1 GB = 1024 MB) : GB/min = (MB/s × 60) / 1024 et GB/h = (MB/s × 3600) / 1024.'
     },
 
     pt: {
@@ -1293,7 +1359,18 @@
       unitSecShort: 's',
       unitMinShort: 'min',
       unitHourShort: 'h',
-      lessThanOneSec: '< 1 s'
+      lessThanOneSec: '< 1 s',
+
+      faqTitle: '6. Perguntas frequentes',
+      faqBadge: 'Como funciona',
+      faqQ1: 'É seguro? Meus arquivos são enviados para a internet?',
+      faqA1: 'Sim, é 100% local e offline. O navegador apenas grava e lê um arquivo temporário (bench_tmp.bin) dentro da pasta que você escolhe, apaga-o automaticamente ao final e nunca envia dados pela internet.',
+      faqQ2: 'Qual é a diferença em relação ao CrystalDiskMark?',
+      faqA2: 'O CrystalDiskMark usa APIs nativas de baixo nível e E/S direta para ignorar o cache do sistema. Esta ferramenta mede E/S sequencial no navegador pela File System Access API; por isso o cache do SO e SLC influenciam os picos, enquanto testes sustentados refletem cópias reais.',
+      faqQ3: 'Quais navegadores são compatíveis?',
+      faqA3: 'Testes locais de leitura/escrita exigem navegadores Chromium no desktop compatíveis com window.showDirectoryPicker(), como Google Chrome, Microsoft Edge ou Brave. No Firefox, Safari ou celular, a calculadora e a tabela de referência continuam disponíveis.',
+      faqQ4: 'Como são calculados GB/minuto e GB/hora?',
+      faqA4: 'As projeções usam sua velocidade sustentada de escrita (ou a média em testes curtos) com gigabytes binários (1 GB = 1024 MB): GB/min = (MB/s × 60) / 1024 e GB/h = (MB/s × 3600) / 1024.'
     },
 
     ru: {
@@ -1477,7 +1554,18 @@
       unitSecShort: 'с',
       unitMinShort: 'мин',
       unitHourShort: 'ч',
-      lessThanOneSec: '< 1 с'
+      lessThanOneSec: '< 1 с',
+
+      faqTitle: '6. Частые вопросы',
+      faqBadge: 'Как это работает',
+      faqQ1: 'Это безопасно? Файлы куда-то загружаются?',
+      faqA1: 'Да, инструмент работает на 100% локально и офлайн. Браузер создаёт и читает только временный файл (bench_tmp.bin) в выбранной вами папке, автоматически удаляет его и не отправляет никаких данных в интернет.',
+      faqQ2: 'Чем это отличается от CrystalDiskMark?',
+      faqA2: 'CrystalDiskMark использует низкоуровневые API ОС и прямой ввод-вывод в обход кэша. Этот инструмент измеряет последовательный ввод-вывод браузера через File System Access API, поэтому кэш ОС и SLC влияют на пики, а длительные тесты близки к реальному копированию.',
+      faqQ3: 'Какие браузеры поддерживаются?',
+      faqA3: 'Для локального тестирования нужны настольные браузеры на базе Chromium с поддержкой window.showDirectoryPicker(): Google Chrome, Microsoft Edge или Brave. В Firefox, Safari и на смартфонах доступны калькулятор и таблица ориентиров.',
+      faqQ4: 'Как рассчитываются GB/мин и GB/час?',
+      faqA4: 'Прогноз вычисляется по устойчивой скорости записи (или средней в коротких тестах) в двоичных гигабайтах (1 GB = 1024 MB): GB/мин = (MB/s × 60) / 1024 и GB/час = (MB/s × 3600) / 1024.'
     },
 
     ja: {
@@ -1661,7 +1749,18 @@
       unitSecShort: '秒',
       unitMinShort: '分',
       unitHourShort: '時間',
-      lessThanOneSec: '< 1 秒'
+      lessThanOneSec: '< 1 秒',
+
+      faqTitle: '6. よくある質問',
+      faqBadge: '仕組み',
+      faqQ1: '安全ですか？ファイルが外部に送信されませんか？',
+      faqA1: 'はい、100% ローカル・オフライン動作です。ブラウザは選択したフォルダ内に一時ファイル（bench_tmp.bin）のみを読み書きし、終了後に自動削除します。外部へのデータ送信は一切ありません。',
+      faqQ2: 'CrystalDiskMark との違いは何ですか？',
+      faqA2: 'CrystalDiskMark は OS の低レベル API とダイレクト I/O でキャッシュを回避します。本ツールは File System Access API によるブラウザ経由の連続 I/O を測定するため OS や SLC キャッシュの影響を受けますが、持続テストは実際のコピー速度に近い目安になります。',
+      faqQ3: 'どのブラウザに対応していますか？',
+      faqA3: 'ローカル読み書きテストには window.showDirectoryPicker() に対応するデスクトップ版 Chromium ブラウザ（Google Chrome、Microsoft Edge、Brave）が必要です。Firefox・Safari・モバイルでは計算機とリファレンス表を利用できます。',
+      faqQ4: 'GB/分 と GB/時間 はどう計算されますか？',
+      faqA4: '持続書き込み速度（短時間テストでは平均速度）から 2 進ギガバイト（1 GB = 1024 MB）で算出します：GB/分 = (MB/s × 60) / 1024、GB/時間 = (MB/s × 3600) / 1024。'
     },
 
     de: {
@@ -1845,7 +1944,18 @@
       unitSecShort: 's',
       unitMinShort: 'Min',
       unitHourShort: 'Std',
-      lessThanOneSec: '< 1 s'
+      lessThanOneSec: '< 1 s',
+
+      faqTitle: '6. Häufig gestellte Fragen',
+      faqBadge: 'So funktioniert es',
+      faqQ1: 'Ist das sicher? Werden meine Dateien hochgeladen?',
+      faqA1: 'Ja, alles läuft zu 100 % lokal und offline. Der Browser schreibt und liest nur eine temporäre Datei (bench_tmp.bin) im ausgewählten Ordner, löscht sie danach automatisch und sendet keinerlei Daten ins Internet.',
+      faqQ2: 'Wie unterscheidet sich das von CrystalDiskMark?',
+      faqA2: 'CrystalDiskMark nutzt systemnahe OS-APIs und Direct-I/O, um Caches zu umgehen. Dieses Tool misst sequenzielle Browser-E/A über die File System Access API; OS- und SLC-Caches beeinflussen Spitzenwerte, während längere Tests reale Kopiervorgänge gut abbilden.',
+      faqQ3: 'Welche Browser werden unterstützt?',
+      faqA3: 'Für lokale Lese-/Schreibtests sind Desktop-Chromium-Browser mit window.showDirectoryPicker() nötig, z. B. Google Chrome, Microsoft Edge oder Brave. In Firefox, Safari oder mobil bleiben Kopierzeit-Rechner und Referenztabelle nutzbar.',
+      faqQ4: 'Wie werden GB/Minute und GB/Stunde berechnet?',
+      faqA4: 'Die Prognosen basieren auf der dauerhaften Schreibgeschwindigkeit (oder dem Durchschnitt bei kurzen Tests) mit binären Gigabyte (1 GB = 1024 MB): GB/Min = (MB/s × 60) / 1024 und GB/Std = (MB/s × 3600) / 1024.'
     }
   };
 

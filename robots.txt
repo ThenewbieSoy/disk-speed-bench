@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thenewbiesoy.github.io/disk-speed-bench/sitemap.xml

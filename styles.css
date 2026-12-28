@@ -1093,6 +1093,37 @@ select:disabled {
   gap: 6px;
 }
 
+/* FAQ section */
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.faq-item {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.faq-item h3 {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+.faq-item p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
 /* Footer */
 .app-footer {
   margin-top: 28px;
@@ -1159,7 +1190,8 @@ select:disabled {
   }
 
   .form-grid,
-  .calc-grid {
+  .calc-grid,
+  .faq-grid {
     grid-template-columns: 1fr;
   }
 

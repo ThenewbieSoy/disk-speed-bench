@@ -45,10 +45,11 @@ A **100% client-side** static web application (pure HTML, CSS, JavaScript, and S
 
 ## Search Engine Indexing & SERP Favicon Guidelines (Google / Bing)
 
-- **Do not block icon assets in `robots.txt`:** Verify there is **no** `robots.txt` disallowing `favicon.ico`, `*.png`, `*.svg`, or `site.webmanifest` so search crawlers can fetch them.
-- **Relative paths (`./...`):** All icon, manifest, stylesheet, and script references use `./` relative paths so they work identically under both `username.github.io/repo/` and custom domains.
-- **Optional canonical URL:** Uncomment and set `<link rel="canonical" href="https://username.github.io/repo-name/">` in `index.html` to your final published URL.
-- **Google Search Console:** After deploying to GitHub Pages, submit your site URL in **Google Search Console** and request indexing/re-indexing. Keep in mind that Google may take several days or weeks to crawl and update the favicon shown in SERP results.
+- **Production URL:** `https://thenewbiesoy.github.io/disk-speed-bench/`
+- **Crawlability files included:** `robots.txt` (`Allow: /` + sitemap reference) and `sitemap.xml` are included in the root without blocking `favicon.ico`, `*.png`, `*.svg`, or `site.webmanifest`.
+- **Structured Data & Social Cards:** `index.html` includes JSON-LD schemas for `WebApplication` and `FAQPage` (matching the visible FAQ section), plus canonical URL, Open Graph (`og:*`), and Twitter/X Card (`twitter:*`) metadata.
+- **Relative asset paths (`./...`):** Icon, manifest, stylesheet, and script links use `./` relative paths for full compatibility with GitHub Pages subpaths and custom domains.
+- **Google Search Console:** After deploying to GitHub Pages, submit `https://thenewbiesoy.github.io/disk-speed-bench/` and `sitemap.xml` in **Google Search Console** and request indexing. Keep in mind that Google may take several days or weeks to refresh the favicon displayed in SERP results.
 
 ## Regenerating Icons
 

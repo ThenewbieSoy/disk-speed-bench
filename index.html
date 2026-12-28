@@ -3,20 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Local Storage Speed Tester · Browser I/O</title>
-  <meta name="description" id="metaDescription" content="100% client-side local sequential read/write storage speed tester using the File System Access API. No backend, no data uploads.">
-  <meta name="robots" content="index, follow">
+  <title>Local Storage Speed Test — Free Browser SSD, HDD &amp; USB Benchmark</title>
+  <meta name="description" id="metaDescription" content="Free 100% client-side SSD, HDD, USB &amp; SD speed test in your browser. Measure real read/write MB/s, project GB/h, compare tiers, and track history locally.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#0f172a">
-  <!-- Adjust canonical URL to your final GitHub Pages or custom domain URL -->
-  <!-- <link rel="canonical" href="https://username.github.io/repo-name/"> -->
+  <link rel="canonical" href="https://thenewbiesoy.github.io/disk-speed-bench/">
 
   <!-- Open Graph / Social preview -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Local Storage Speed Tester · Browser I/O">
-  <meta property="og:description" content="100% client-side local sequential read/write storage speed tester using the File System Access API. No backend, no data uploads.">
-  <meta property="og:image" content="./android-chrome-512x512.png">
+  <meta property="og:site_name" content="Disk Speed Bench">
+  <meta property="og:title" content="Local Storage Speed Test — Free Browser SSD, HDD &amp; USB Benchmark">
+  <meta property="og:description" content="Free 100% client-side SSD, HDD, USB &amp; SD speed test in your browser. Measure real read/write MB/s, project GB/h, compare tiers, and track history locally.">
+  <meta property="og:url" content="https://thenewbiesoy.github.io/disk-speed-bench/">
+  <meta property="og:image" content="https://thenewbiesoy.github.io/disk-speed-bench/android-chrome-512x512.png">
   <meta property="og:image:width" content="512">
   <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Disk Speed Bench — Local Storage Speed Test">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Local Storage Speed Test — Free Browser SSD, HDD &amp; USB Benchmark">
+  <meta name="twitter:description" content="Free 100% client-side SSD, HDD, USB &amp; SD speed test in your browser. Measure real read/write MB/s, project GB/h, compare tiers, and track history locally.">
+  <meta name="twitter:image" content="https://thenewbiesoy.github.io/disk-speed-bench/android-chrome-512x512.png">
 
   <!-- Complete favicon & PWA icon set (relative paths for GitHub Pages subpath compatibility) -->
   <link rel="icon" type="image/x-icon" href="./favicon.ico">
@@ -28,6 +36,68 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./android-chrome-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
   <link rel="manifest" href="./site.webmanifest">
+
+  <!-- Structured Data: WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Disk Speed Bench",
+    "description": "Free 100% client-side SSD, HDD, USB & SD speed test in your browser using the File System Access API.",
+    "url": "https://thenewbiesoy.github.io/disk-speed-bench/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows, macOS, Linux, ChromeOS (Chromium browsers)",
+    "browserRequirements": "Requires File System Access API (Chrome, Edge, Brave)",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "inLanguage": ["en", "es", "zh", "hi", "ar", "fr", "pt", "ru", "ja", "de"]
+  }
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is it safe? Are my files uploaded anywhere?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, it is 100% client-side and offline. Your browser only writes and reads a temporary file (bench_tmp.bin) inside the folder you explicitly choose, deletes it automatically afterward, and never sends data over the internet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is this different from CrystalDiskMark?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CrystalDiskMark uses low-level native OS APIs and direct I/O to bypass system caches. This tool measures browser-level sequential I/O via the File System Access API, so OS caches, write buffers, and SLC caches can influence peak speeds, while sustained runs closely reflect real-world file copies."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which browsers are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Running local read/write benchmarks requires desktop Chromium browsers that support window.showDirectoryPicker(), such as Google Chrome, Microsoft Edge, or Brave. On Firefox, Safari, or mobile devices, the copy time calculator and interface reference table remain available."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How are GB/minute and GB/hour calculated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Projections are computed from your sustained write speed (or average speed on short tests) using binary gigabytes (1 GB = 1024 MB): GB/min = (MB/s × 60) / 1024 and GB/hour = (MB/s × 3600) / 1024."
+        }
+      }
+    ]
+  }
+  </script>
 
   <link rel="stylesheet" href="./styles.css">
 </head>
@@ -381,6 +451,36 @@
             </thead>
             <tbody id="historyTableBody"></tbody>
           </table>
+        </div>
+      </section>
+
+      <!-- Compact FAQ / How it works (indexable semantic content) -->
+      <section class="card faq-card full-span" aria-labelledby="faqTitle">
+        <div class="card-header">
+          <h2 id="faqTitle" data-i18n="faqTitle">6. Frequently Asked Questions</h2>
+          <span class="badge badge-muted" data-i18n="faqBadge">How it works</span>
+        </div>
+
+        <div class="faq-grid">
+          <article class="faq-item">
+            <h3 data-i18n="faqQ1">Is it safe? Are my files uploaded anywhere?</h3>
+            <p data-i18n="faqA1">Yes, it is 100% client-side and offline. Your browser only writes and reads a temporary file (bench_tmp.bin) inside the folder you explicitly choose, deletes it automatically afterward, and never sends data over the internet.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-i18n="faqQ2">How is this different from CrystalDiskMark?</h3>
+            <p data-i18n="faqA2">CrystalDiskMark uses low-level native OS APIs and direct I/O to bypass system caches. This tool measures browser-level sequential I/O via the File System Access API, so OS caches, write buffers, and SLC caches can influence peak speeds, while sustained runs closely reflect real-world file copies.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-i18n="faqQ3">Which browsers are supported?</h3>
+            <p data-i18n="faqA3">Running local read/write benchmarks requires desktop Chromium browsers that support window.showDirectoryPicker(), such as Google Chrome, Microsoft Edge, or Brave. On Firefox, Safari, or mobile devices, the copy time calculator and interface reference table remain available.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-i18n="faqQ4">How are GB/minute and GB/hour calculated?</h3>
+            <p data-i18n="faqA4">Projections are computed from your sustained write speed (or average speed on short tests) using binary gigabytes (1 GB = 1024 MB): GB/min = (MB/s × 60) / 1024 and GB/hour = (MB/s × 3600) / 1024.</p>
+          </article>
         </div>
       </section>
     </main>
